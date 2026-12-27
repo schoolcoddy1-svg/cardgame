@@ -1,0 +1,114 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body{
+  background: rgb(23, 2, 35);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card{
+  max-width: 400px;
+  width: 100%;
+  background: rgb(0, 2, 45);
+  padding-left: 60px;
+  padding-top: 80px;
+  border-radius: 48px 16px 48px 16px;
+  box-shadow: 0 0 20px rgb(27, 27, 67),
+  0 0 60px blueviolet;
+  border: 1px solid blue;
+  text-align: center;
+  transition: transform 0.25s ease, box-shadow 0.3s ease;
+}
+.card:hover{
+  transform: translateY(-8px) scale(1.3);
+  box-shadow:
+  0 0 35px rgb(12, 172, 207),
+  0 0 80px rgb(204, 149, 255);
+}
+.card-icon{
+  font-size: 70px;
+  line-height: 1;
+  margin-bottom: 20px;
+}
+.game-title{
+  font-size:35px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color:beige;
+  text-shadow:
+  0 0 12px rgb(5, 225, 207),
+  0 0 30px rgb(217, 28, 182),
+  0 0 60px rgb(69, 233, 69);
+  margin-bottom: 10px;
+}
+.game-desc{
+  color:rgb(195, 65, 255);
+  font-size: 16px;
+  line-height: 1;
+  margin-bottom: 20px;
+  text-shadow: 0 0 8px red;
+}
+.stat{
+  display:flex;
+  justify-content: center;
+  gap: 20px;
+  color:azure;
+  font-weight: 500;
+  font-size: 16px;
+  background: rgb(83, 83, 83);
+  padding: 10px 0;
+  border-top: 1px solid red;
+  border-bottom: 1px solid rgb(82, 1, 14);
+  margin-bottom: 18px;
+}
+.stat span{
+  display: flex;
+  align-items: center;
+  gap:6px;
+  letter-spacing: 0.3px;
+}
+.tags{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap:10px;
+  margin-bottom: 24px;
+}
+.tag{
+  display: inline-block;
+  background-color: rgb(173, 184, 184);
+  padding:6px 18px;
+  border-radius: 40px;
+  font-size: 13px;
+  font-weight: 400;
+  border: 1px solid red;
+  box-shadow: 0 0 12px red;
+  text-shadow: 0 0 8px goldenrod;
+}
+.btn{
+  display: inline-block;
+  background: linear-gradient(145deg, blue, rgb(208, 102, 120));
+  color:black;
+  font-weight: 700;
+  font-size: 20px;
+  padding: 14px 18px;
+  border-radius: 60px;
+  text-decoration: none;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  border: 1px solid red;
+  width: 100%;
+  margin-bottom: 30px;
+  transition: all 0.2s ease;
+}
+.btn:hover{
+  background-color: brown;
+  transform: scale(1.3);
+}
